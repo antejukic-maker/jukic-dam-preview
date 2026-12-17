@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="101" height="147" fill="none">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M101 48.795V147H0v-.148c60.868-2.953 100.851-36.328 100.851-97.614H52.066c0 29.83-20.438 46.666-52.066 48.143V48.795h101z" fill="#929497"></path>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M51.768 0H101v48.733H51.768V0zm16.41 16.244H84.59V32.49H68.18V16.244z" fill="#F57339"></path>
+  <path d="M84.739 32.489h-16.56v16.244h16.56V32.49z" fill="url(#paint0_linear)"></path>
+  <defs>
+    <linearGradient id="paint0_linear" x1="76.443" y1="48.75" x2="76.443" y2="32.454" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".1"></stop>
+      <stop offset=".037" stop-color="#F4F4F4" stop-opacity=".144"></stop>
+      <stop offset=".2" stop-color="#CBCBCB" stop-opacity=".333"></stop>
+      <stop offset=".358" stop-color="#AAA" stop-opacity=".518"></stop>
+      <stop offset=".509" stop-color="#929292" stop-opacity=".694"></stop>
+      <stop offset=".65" stop-color="#848484" stop-opacity=".859"></stop>
+      <stop offset=".771" stop-color="gray"></stop>
+    </linearGradient>
+  </defs>
+</svg>
